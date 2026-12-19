@@ -1,10 +1,10 @@
 {
     "cycle": "2026121918", 
     "producer": "BandSOS FFWC", 
-    "status": "done", 
+    "status": "published", 
     "lastforecast": {
         "date": "2026-12-19", 
-        "cycle": "12"
+        "cycle": "18"
     }, 
-    "lastupdate": "2026-12-19 22:35:06"
+    "lastupdate": "2026-12-19 22:42:03"
 }
